@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <!--NAVIGATION BAR -->
+  <nav class="navbar">
+    <div class="logo">Eventify</div>
+    <ul class="nav-links">
+
+      <!--Search bar -->
+  <div class="search-container">
+    <input
+      type="text"
+      id="search-input"
+      placeholder="Search events..."
+      onkeyup="searchEvents()"
+    />
+    <button id="search-btn" onclick="searchEvents()">🔍</button>
+  </div>
+      <li><a href="mybookings.html">My Bookings</a></li>
+      <li><button id="logout-btn">Logout</button></li>
+    </ul>
+  </nav>
+    <section id="event-container" class="event-list">
+    <!-- Events will be loaded dynamically via JS -->
+  </section>
+   <script src="js/script.js"></script>
+</body>
+</html>

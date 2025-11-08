@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Event | Event Booking</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">Eventify</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><button id="logout-btn">Logout</button></li>
+    </ul>
+  </nav>
+
+  <div class="booking-container">
+    <h2>Book Your Event</h2>
+    <div id="selected-event"></div>
+
+    <form id="booking-form">
+      <input type="text" id="user-name" placeholder="Full Name" required />
+      <input type="email" id="user-email" placeholder="Email" required />
+      <input type="number" id="num-tickets" placeholder="Number of Tickets" required />
+      <button type="submit" onclick="confirmBooking()">Confirm Booking</button>
+    </form>
+
+    <p id="confirmation-message" class="message"></p>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

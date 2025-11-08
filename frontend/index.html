@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Event Booking System</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">Eventify</div>
+    <ul class="nav-links">
+      
+  <div class="search-container">
+    <input
+      type="text"
+      id="search-input"
+      placeholder="Search events..."
+      onkeyup="searchEvents()"
+    />
+    <button id="search-btn" onclick="searchEvents()">🔍</button>
+  </div>
+      <li><a href="login.html">Login</a></li>
+      <li><a href="register.html">Register</a></li>
+    </ul>
+   
+  </nav>
+
+  
+  <section class="hero">
+    <h1>Welcome! Discover. Book. Celebrate.</h1>
+    <p>From concerts to fests! Find the vibe. Book the moment!!</p>
+  </section>
+
+  <section id="event-container" class="event-list">
+    
+  </section>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

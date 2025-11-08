@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Organizer Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">Eventify</div>
+    <ul class="nav-links">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="#my-events-container">My Events</a></li>
+      <li><a href="#add-event-form">Add Event</a></li>
+      <li><button id="logout-btn">Logout</button></li>
+    </ul>
+  </nav>
+
+  <section class="organizer-container">
+    <h2>Organizer Dashboard</h2>
+    <!-- Summary Data -->
+   <h3 style="margin-left: 40px;">Booking Information</h3> 
+  <section class="summaryorg-section" id="summaryorgSection">
+    
+    <div class="summaryorg-card">
+      <h3 id="totalEvents">0</h3>
+      <p>Total Events</p>
+    </div>
+    <div class="summaryorg-card">
+      <h3 id="totalTicketssold">0</h3>
+      <p>Total Tickets Sold</p>
+    </div>
+    <div class="summaryorg-card">
+      <h3 id="bookingper">0%</h3>
+      <p>Booking Percentage</p>
+    </div>
+  </section>
+    <h3 style="margin-left: 40px;">Add New Event</h3>
+    <!-- 🔹 Add Event Form -->
+    <form id="add-event-form" enctype="multipart/form-data">
+      <input type="text" id="event-title" placeholder="Event Title" required />
+      <input type="date" id="event-date" required />
+      <input type="text" id="event-location" placeholder="Location" required />
+      <textarea id="event-description" placeholder="Event Description" required></textarea>
+      <input type="number" id="event-seats" placeholder="Total Seats" min="1" required />
+      <input type="number" id="event-price" placeholder="Ticket Price (₹)" min="0" required />
+
+      <!-- 🔸 Image Upload -->
+      <label for="event-image">Event Image:</label>
+      <input type="file" id="event-image" accept="image/*" required />
+
+      <button type="submit">Add Event</button>
+    </form>
+
+    <!-- 🔹 List of My Events -->
+    <h3>My Events</h3>
+    <div id="my-events-container"></div>
+  </section>
+
+
+ 
+
+  <script src="js/script.js"></script>
+</body>
+</html>
